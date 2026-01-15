@@ -1,0 +1,16 @@
+.moon-phase {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.moon-phase svg {
+  display: block;
+}
+
+@media print {
+  .moon-phase svg {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+}

@@ -1,0 +1,12 @@
+.tide-graph {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+@media print {
+  .tide-graph {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+}

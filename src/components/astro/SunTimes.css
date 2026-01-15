@@ -1,0 +1,30 @@
+.sun-times {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.6rem;
+  color: #666;
+  margin-top: 2px;
+}
+
+.sunrise,
+.sunset {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.sunrise svg,
+.sunset svg {
+  flex-shrink: 0;
+}
+
+@media print {
+  .sun-times {
+    font-size: 6pt;
+  }
+
+  .sun-times svg {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+}

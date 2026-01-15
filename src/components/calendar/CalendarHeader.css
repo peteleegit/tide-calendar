@@ -1,0 +1,108 @@
+.calendar-header {
+  margin-bottom: 1rem;
+}
+
+.header-top {
+  margin-bottom: 1rem;
+}
+
+.header-main {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.station-info {
+  flex: 1;
+}
+
+.station-name {
+  margin: 0;
+  font-size: 1.5rem;
+  color: #1a5276;
+}
+
+.station-distance {
+  margin: 0.25rem 0 0;
+  font-size: 0.875rem;
+  color: #666;
+}
+
+.month-nav {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.nav-btn {
+  background: #1a5276;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  font-size: 1.25rem;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background 0.2s;
+}
+
+.nav-btn:hover {
+  background: #2980b9;
+}
+
+.month-title {
+  margin: 0;
+  font-size: 1.5rem;
+  min-width: 200px;
+  text-align: center;
+  color: #333;
+}
+
+.loading-indicator {
+  width: 100%;
+  text-align: center;
+  color: #666;
+  font-style: italic;
+}
+
+.export-btn {
+  background: #27ae60;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background 0.2s;
+}
+
+.export-btn:hover:not(:disabled) {
+  background: #2ecc71;
+}
+
+.export-btn:disabled {
+  background: #95a5a6;
+  cursor: not-allowed;
+}
+
+@media print {
+  .header-top,
+  .nav-btn,
+  .export-btn {
+    display: none;
+  }
+
+  .header-main {
+    justify-content: center;
+  }
+
+  .station-name {
+    font-size: 24pt;
+    text-align: center;
+  }
+
+  .month-title {
+    font-size: 18pt;
+  }
+}

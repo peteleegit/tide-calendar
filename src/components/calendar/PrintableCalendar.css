@@ -1,0 +1,132 @@
+.printable-calendar {
+  width: 1400px; /* Landscape width */
+  padding: 20px;
+  background: white;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Banner with location image */
+.printable-banner {
+  height: 100px;
+  margin: -20px -20px 15px -20px;
+  background: linear-gradient(135deg, #1a5276 0%, #2980b9 50%, #3498db 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.printable-banner::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.3);
+}
+
+.printable-banner-overlay {
+  position: relative;
+  z-index: 1;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 12px 40px;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+.printable-title {
+  margin: 0;
+  font-size: 24px;
+  color: #1a5276;
+}
+
+.printable-month {
+  margin: 4px 0 0;
+  font-size: 18px;
+  color: #555;
+  font-weight: normal;
+}
+
+.printable-grid {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+/* Table header row (Sun, Mon, Tue, etc.) */
+.printable-day-header {
+  background: #1a5276;
+  color: white;
+  padding: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.printable-day {
+  border: 1px solid #ddd;
+  vertical-align: top;
+  padding: 4px;
+  height: 120px;
+  background: white;
+}
+
+.printable-day.other-month {
+  background: #f9f9f9;
+  opacity: 0.6;
+}
+
+/* Day cell header (moon phase + day number) */
+.printable-day-cell-header {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 2px;
+}
+
+.printable-day-number {
+  font-weight: bold;
+  font-size: 14px;
+  color: #1a5276;
+}
+
+.printable-day-content {
+  height: 50px;
+  margin: 2px 0;
+}
+
+.printable-day-content .no-data {
+  font-size: 10px;
+  color: #999;
+  text-align: center;
+  padding-top: 15px;
+}
+
+.printable-day-footer {
+  font-size: 9px;
+}
+
+/* Override TideInfo styles for print */
+.printable-day .tide-info {
+  font-size: 9px;
+  gap: 1px;
+}
+
+.printable-day .tide-item {
+  padding: 1px 0;
+}
+
+/* Override TideGraph styles for print */
+.printable-day .tide-graph {
+  height: 50px;
+}
+
+/* Override MoonPhase for smaller display */
+.printable-day .moon-phase {
+  width: 14px;
+  height: 14px;
+  font-size: 14px;
+}

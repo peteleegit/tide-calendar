@@ -1,0 +1,60 @@
+.calendar-grid-container {
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.weekday-header {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  background: #1a5276;
+  color: white;
+}
+
+.weekday-cell {
+  padding: 0.75rem;
+  text-align: center;
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 1px;
+  background: #e0e0e0;
+}
+
+@media (max-width: 900px) {
+  .weekday-cell {
+    padding: 0.5rem;
+    font-size: 0.75rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .calendar-grid-container {
+    overflow-x: auto;
+  }
+
+  .weekday-header,
+  .calendar-grid {
+    min-width: 700px;
+  }
+}
+
+@media print {
+  .calendar-grid-container {
+    box-shadow: none;
+    border: 1px solid #333;
+  }
+
+  .weekday-header {
+    background: #333;
+  }
+
+  .calendar-grid {
+    gap: 0;
+  }
+}
